@@ -8,7 +8,7 @@ Add an entry under Unreleased when a change merges.
 
 ## Unreleased
 
-- **Docs**: Added this changelog and rebuilt the short history so far.
+- **Docs**: Added this changelog and rebuilt the short history so far. ([#3](https://github.com/almadon/novak-integracije/pull/3))
 
 ## 2026-08-16 to 2026-11-24, never released (reconstructed from the commit and pull request record)
 
