@@ -8,6 +8,7 @@ Add an entry under Unreleased when a change merges.
 
 ## Unreleased
 
+- **Docs**: The CI file's note on where to copy an image build from now points at the core repository, since novak-konzol is superseded.
 - **Docs**: Added this changelog and rebuilt the short history so far. ([#3](https://github.com/almadon/novak-integracije/pull/3))
 
 ## 2026-08-16 to 2026-11-24, never released (reconstructed from the commit and pull request record)
