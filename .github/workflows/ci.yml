@@ -2,7 +2,8 @@
 # natively and is catalogued in the core repo's registry as an external entry.
 #
 # When one does need code, add a build job here plus an image publish to ghcr,
-# following the pattern in novak-konzol.
+# following the pattern in the core repository's
+# .github/workflows/images.yml.
 
 name: ci
 
