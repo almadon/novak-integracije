@@ -3,7 +3,7 @@
 #
 # When one does need code, add a build job here plus an image publish to ghcr,
 # following the pattern in the core repository's
-# .github/workflows/images.yml (novak-konzol, which this used to point to, is superseded).
+# .github/workflows/images.yml.
 
 name: ci
 
